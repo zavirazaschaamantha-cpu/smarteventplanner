@@ -1,0 +1,6 @@
+{
+  "name": "Event Planner Ku",
+  "description": "Aplikasi manajemen acara digital (SmartEvent Planner) untuk pendaftaran, tiket QR, absensi, dan laporan real-time.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

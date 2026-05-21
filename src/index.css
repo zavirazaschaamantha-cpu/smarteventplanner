@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Custom global styles for smooth scrolls and modern inputs */
+html, body {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  background-color: #0f0720;
+  color: #ffffff;
+}
+
+/* Base custom classes for the beautiful theme */
+.frosted-glass-bg {
+  background: radial-gradient(circle at 10%, 10%, #4c1d95 0%, transparent 60%),
+              radial-gradient(circle at 90%, 10%, #db2777 0%, transparent 60%),
+              radial-gradient(circle at 90%, 90%, #7c3aed 0%, transparent 60%),
+              radial-gradient(circle at 10%, 90%, #9d174d 0%, transparent 60%);
+  background-color: #0f0720;
+  background-attachment: fixed;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 24px;
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.03) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.glass-pill {
+  background: rgba(219, 39, 119, 0.15) !important;
+  color: #f472b6 !important;
+  border: 1px solid rgba(219, 39, 119, 0.25) !important;
+}
+
+.glass-badge-pro {
+  background: linear-gradient(to right, #db2777, #7c3aed);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 750;
+  color: white;
+}
+
+/* Custom pink-purple subtle animations and glow effects */
+.glow-purple {
+  box-shadow: 0 0 25px -5px rgba(168, 85, 247, 0.5);
+}
+
+.glow-pink {
+  box-shadow: 0 0 25px -5px rgba(236, 72, 153, 0.5);
+}
+
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
+
